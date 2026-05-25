@@ -1,0 +1,23 @@
+{
+  "name": "crispr-sever-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.11.8",
+    "apollo-upload-client": "^18.0.1",
+    "graphql": "^16.9.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5",
+    "vue-apexcharts": "^1.7.0",
+    "apexcharts": "^3.54.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "vite": "^5.4.10"
+  }
+}

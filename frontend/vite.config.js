@@ -6,8 +6,11 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/graphql': 'http://localhost:4000',
-      '/upload':  'http://localhost:4000'
+      '/graphql': {
+        target: 'http://localhost:4000',
+        ws: true
+      },
+      '/upload': 'http://localhost:4000'
     }
   }
 })

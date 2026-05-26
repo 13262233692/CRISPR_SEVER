@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@apollo/client": "^3.11.8",
-    "apollo-upload-client": "^18.0.1",
+    "graphql-ws": "^5.14.3",
     "graphql": "^16.9.0",
     "vue": "^3.5.13",
     "vue-router": "^4.4.5",
